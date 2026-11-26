@@ -1,9 +1,9 @@
-from django.db import models
 from django.contrib import auth
+from django.contrib.auth.base_user import BaseUserManager
 from django.contrib.auth.hashers import make_password
 
 
-class CustomUserManager(models.Manager):
+class CustomUserManager(BaseUserManager):
 
     use_in_migrations = True
 
@@ -22,9 +22,9 @@ class CustomUserManager(models.Manager):
         return await self.aget(**{self.model.USERNAME_FIELD: self.normalize_email(email)})
 
     def _create_user_object(self, email, password, **extra_fields):
+        email = self.normalize_email(email)
         if not email:
             raise ValueError('The given email must be set')
-        email = self.normalize_email(email)
         user = self.model(email=email, **extra_fields)
         user.password = make_password(password)
         return user

@@ -27,7 +27,7 @@ SESSION_COOKIE_AGE = 60 * 60 * 1
 # Whether the session cookie should be secure (https:// only).
 SESSION_COOKIE_SECURE = True
 # The path of the session cookie.
-SESSION_COOKIE_PATH = DJANGO_ADMIN_SECRET_PATH  # because , sessions are only used in this projectAdmin, chand zabane bashe chi?
+SESSION_COOKIE_PATH = f'/{DJANGO_ADMIN_SECRET_PATH}'  # because , sessions are only used in this projectAdmin, chand zabane bashe chi?
 # Whether a user's session cookie expires when the web browser is closed.
 SESSION_EXPIRE_AT_BROWSER_CLOSE = True
 

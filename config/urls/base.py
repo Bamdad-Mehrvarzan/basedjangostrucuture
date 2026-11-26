@@ -30,5 +30,5 @@ urlpatterns = [
     prefix_default_language=True,
 ) + [
     # Admin panel (non-localized, evaluated last).
-    path(settings.DJANGO_ADMIN_SECRET_PATH, admin.site.urls),
+    path(f'{settings.DJANGO_ADMIN_SECRET_PATH}/', admin.site.urls),
 ]

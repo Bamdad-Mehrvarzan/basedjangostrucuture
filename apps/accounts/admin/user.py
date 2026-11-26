@@ -46,7 +46,7 @@ class CustomUserAdmin(UserAdmin):
     form = CustomUserChangeForm
     add_form = CustomAdminUserCreationForm
     change_password_form = CustomAdminPasswordChangeForm
-    list_display = ('email', 'first_name', 'last_name', 'is_staff')
+    list_display = ('email', 'first_name', 'last_name', 'is_staff', 'is_active')
     list_filter = ('is_staff', 'is_superuser', 'is_active', 'groups')
 
     # In the future, if needed, an appropriate index can be created for the query used in this search.
