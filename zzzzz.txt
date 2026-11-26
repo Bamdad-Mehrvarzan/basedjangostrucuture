@@ -1,0 +1,231 @@
+File hayi ke bayad new line dashte bashand dar enteha :
+.txt
+.py
+
+
+
+Mavaredi ke nabayad dar Image nahayi bashand :
+requirements      =>      Ok in Dockerfile
+
+
+Tarjome ha dar akhar ezafe shavad :
+base_model.py
+
+
+
+requirements       =>   Done
+core               =>   Done
+accounts           =>   
+  
+
+
+Sakhtane file example env
+
+
+id, uuid, created_at, updated_at, date_joined -> dar form va serializer nabayad baraye modify ya create bashand
+QuerySet.update() -> updated_at  bayad dasti bashe
+haja chizi create mishe , bayad uudi baresi beshe vase tekrari naboodanesh
+agar jayi niaz bood baraye UUDI an az uudi7 estefade shavad ( baraye users khoob nist)
+class Meta : -> vaghti baresi kardim , bebinim baraye BaseModel ham karbord dare ya na
+
+
+
+
+
+
+
+
+
+Idempotency - Idempotency Key
+Financial Reconciliation -> Tatbighe mali ( masalan ba cron job) (hataman mitoone dar soorati ke pardakht bashe dar dar dargah vali dar database nabashe, database ra eslah kone)
+Ebteda record ijad she va sepas bere baraye pardakht
+
+
+
+
+Translation : (az haman folder bekhanad)
+_('User Management')
+
+dar Docker Image bayad bashe ya na :
+tests
+
+related_query_name="user",
+
+    def email_user(self, subject, message, from_email=None, **kwargs):
+        """Send an email to this user."""
+        send_mail(subject, message, from_email, [self.email], **kwargs)
+
+    validator - decosntrubile
+
+
+ezafe kardane is_deleted
+return full_name.strip()
+
+# docuemnt django baraye substitute
+# id gom mishe bad az deletE!
+# accounts bayad negah beshe dar soorate taghire versione django
+
+
+-- settings :
+Settings dar version Jadid dobare baresi shavad ke chizi ezafe kam nashode bashad(document ham khande shavad + relase notes)
+-- document translation kamel khande shavad
+
+-- safheye avale mooshake chi shod dar Django ?
+
+
+
+
+
+
+
+
+SOAL :
+# SHEEBANG LINE CHIST ? va bad az an, in chist dar manage.py->  #!/usr/bin/env python
+# directory migrations dar production va dar Dockerimage lazeme ?
+
+
+DB:
+Points : 
+
+1- Ordering hamishe dar View Anjam beshe (Elzami hast vagarne be moshkel mikhorim)
+ - dar class Meta dar Model nabashe
+ - dar Django Admin agar niaz bood anjam beshe
+
+ (-created_at, -id)
+
+
+
+
+ MOHEM :
+ 1. file haye .py, .txt bayad endline dashte bashand
+ 2. dar payan baraye kole proje pycodestyle zade shavaad - review the project when everything was done
+ 3. makemigrations and makemessages -> development
+ - migrate -> one time in CI / CD -> code ha tori bashad ke container haye dar haye kar az kar nayoftad ( ya masalan agar gharare jadval pak beshe bayad dar nazar gerefte beshe in mozoo)
+ - makemessages Dockerfile
+ - collectstatic  CI / CD -> zamani file haye ghabli pak shavad ke hameye container ha be rooz resani shode bashand
+ - barei she ke kodam ye az file python manage.py bala , file settings ra niaz darand va kodam nadarand. harkodam ke niaz darand dar code ham ba haman neveshte shavad
+ 4- deghat shavad chize eshtebahi dar base.txt baraye requirements nasb nashavad.
+
+
+
+ -  manage.py            -> OK
+ - .dockerignore         ->
+ - requirements          -> OK
+
+
+- Linux : WHERIS,WHATIS,MAN,WITCH
+-docker run -it --name ubuntu-lab ubuntu:26.04 bash
+- lls ?
+- ~ ?
+
+
+
+
+
+
+
+
+
+
+- Done :
+rquirements -> Package haye har mohit baste be niazmandi haye har envrionemnt update shavad - Ye new line dar entehaye file ha hamishe bahe
+core -> dar ayanade chiz haye dg mesle BaseLogModel va ... mitoone ezafe beshe - ( dar soorate taghire version Django , mavaredi ke daroonesh has ba document check beshes)( hameye model ha bayad az BaseModel estefade konan va baste be niazesh agar fieldi ra niaz nadarand an ra None konand)
+config :
+ - wsgi.py ->  ( dar soorate entekhabe yeki, dgari mitoone dar dockerignore biad)
+ - asgi.py ->  ( dar soorate entekhabe yeki, dgari mitoone dar dockerignore biad)
+ - urls / dev.py ( mitoone baraye production mitoone dar dockerignore biad)
+ - Debug : -> dar soorate update version Django , ebteda Django nasb shavad va in file negah shavad - 
+(zadane pycodestyle vaghti project kamel shod)
+(Translation anjam beshe dar akhar)
+(har model ke updated_at ra darad bayad barash signal neveshte beshe)
+--
+pycodestyle
+ruff
+oonyeki
+
+Docker : 
+Image (Redis)
+Container
+Registry (Docker Hub)
+
+
+soal : hajme database chejuri control mishe rooye hard disak ( chon data roozane ziad mishe)
+admin admin ro besazam hengame bala avordane project ( dar development)
+tartibe column ha dar DB moheme?
+soal : agar az tavabe NOW() khode database estefade konim , bar asase kodam tarikh va zaman anjam khahad shod ?
+aya mishe baraye database tarif kard ? ya be connection rabt dare ? ya be computeri ke roosh nasbe
+Soal : MOghayese DOckerfile BADIL ba CHIZI Ke khodam neveshtam
+Soal : redis , redis stack , redis server , fargheshoon chie 
+
+- manage.py, requirements dar container lazeme? ( zamane neveshtane dockerginore kolan hame bakhsh haye proje ro negah konam)
+
+
+
+Ayande : niaz be jelogiri az tekrare UUID tekrari baraye Integirty Error
+Ayande : index gozari bar asase updated_at anjam shavad agar niaz bood dar yek table
+Ayande : Psycopg pool and pGbounter chegoone kar mikonand
+AYande : khandane Document PostreSQL besiar mohem hast baraye DOckerfile
+Ayande : Sentry karbordesh kojas?
+Ayande : JIT , GIL , Free Threaded
+Ayande : gitignore ezafe shavad ( va hame file ha baresi shavad ke kodam ha bayad behesh ezafe shhan)
+Ayande : bazi mavarede marboot be dev mesle dev.txt ya dev.py baraye urls.py chejurie dar dockerginore faghat production biad?
+Ayande : urls.py asli dar "base.py" tartibe olaviat URL ha baresi shavad
+Ayande : Django-admin az tarighe AWS mahdood beshe be faghat yek seri IP. (agar address taghir kone , bayad oon firewall ham update beshe , magar inke kolan bezarim admin/)
+Ayande : Customize kardane Admin - (negah be HyperCharkh)
+Ayande : Ok kardane time zone server va database be UTC
+Ayande : saat server , saate daroone container , saate servere database va... bayad hame yeki bashand. TZ va TIME_ZONE
+Ayande : argument haye dgar makemessages va compilemessages. baraye jam kardan ha khande shavad balash
+
+
+har chizi ke ezafe mishe bayad mavarede zir dar moredesh baresi beshe : 
+
+Secret
+function /
+lazy
+dockerignore ha
+agar niaz be taghir dasht baraye django haye jadid
+tartibe field ha dar Model
+Kolan Tartibe ha mohem hastan ya na dar har jayi 
+Baresi baraye mohit haye mokhtalef
+Type Hinting  + Pydantica
+
+
+
+deploy : 
+https://docs.djangoproject.com/en/6.1/howto/deployment/wsgi/
+https://docs.djangoproject.com/en/6.1/howto/deployment/asgi/
+python manage.py check
+python manage.py check --deploy
+https://docs.djangoproject.com/en/6.1/topics/http/urls/
+
+MOHEM : 
+baraye tarjome ba tavajoh be sakhtari ke daram bayad
+1- har directory koli ke niaz ba tarjome darad , barasy locale besazam va sepas az dakhale an directori python manage.py makemessaes -l it bezanam
+  - deghat shavad ke masire manage.py bayad nesbi dade shavad
+
+
+
+-- Vajebe Shop search shavad va baraye project haye dgar taghri konad
+
+
+Hamin ro bekhaym Production bebari bayad :
+(dockerignore herfei  benevisam)
+0- base.txt -> Shayad niaz be rooz resani dashte bashad
+0- dev.txt -> Shayad niaz be rooz resani dashte bashad
+1- prod.txt -> niaz be rooz resani darad
+
+
+# Stub files badan check beshe
+
+AGAR NIAZ BE taghir version Django bood -> yekbar Django jadid install mishe va file haye marboote baresi mishe + documenteation khande mishe
+pythno or python3 daroone dastoorate docker va hamchenin daroone container?
+OS khode server chi bashe?
+Documentationd Django va DRF badan khande shavad (bakhshe instalation baraye mavarede ezafe tar va ENV ha , mesle psycopg ke dasht)
+
+baraye projeye Jadid , vajehe Shop Search shavad va dar soorate niaz taghir konad dar project
+Har packagi ke ezafe mishe be requirements.txt , moteghayer haye mohitie morede niaz an ham az document check beshe
+
+
+
+SOAL : directory haye test daroone image bashand ya na ? CI/CD chetor mishe?
+Tarjome ha dar enteha sakhte shavad ( dar Dockerfile bayad zade beshe)

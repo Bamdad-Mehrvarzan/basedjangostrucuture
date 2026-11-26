@@ -1,0 +1,20 @@
+1. sequential exectuion
+2. concurrenct exetcion (1 Karmand) (Interleaved exectuion) , concurrency ? -> CPU kamtar bikar mishe (monaseb baraye IO hast?)
+3. parallelism exection (2 ya chand Karmand)
+
+concurrenct : (context switching darim) (single core)
+Paralel : zamanike ke chand CPU dashte bashim ya chand core CPU dashte bashim ?
+soal : agar CPU chand core bashe , abz concorrent mishe?
+
+Thread , CPU (core?) , OS, Kernel OS, RAM, HDD
+agar rooye CPU , hyperthreading faat bashe, be ezaye har physical core , 2ta logical core darim ke mitoonan mohasebat ro mostagh anjam bedan
+in be ma komak mikone ke applicationi benevisim ke multi thread bashe
+multi thread : dar thread haye mokhatelf , task haye mokhtalef ejra konim
+
+multi process? async io ? multi thread?
+
+Karmande BANK - Moshtari -> har kodam mitoonan bikar bemoonan
+
+
+Race condition , dead lock ->
+GoRoutine

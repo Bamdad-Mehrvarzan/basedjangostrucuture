@@ -1,0 +1,794 @@
+Docker version : LTS
+
+Image
+Container
+soal : ye container with two image?
+soal : docker local network?
+
+registry : docker hub
+login kardan dar production niaz has ya nis?
+docker login
+docker logout
+
+soal : database ba ba kodam OS Bashand?
+soal : dgar argument haye command ha lazeme?
+
+type of images : tag& review?
+
+Dockerization 
+
+in CMD : 
+docker
+docker help
+docker images
+docker ps
+docker ps -a
+docker pull hello-world , tagesh chi? versionesh chi?
+docker run --name AMIR hello-world ( khandane marahelseh dar terminal jalebe) (container name?)
+
+docker run --rm busybox
+docker run --name BAMI23 -it busybox
+
+
+Docker client
+Docker Deamon
+
+
+docker help container
+docker container ls
+docker container ls -a
+docker rm AMIR
+docker rm 9a34078181d0
+docker container prune
+
+docker help image
+docker image ls
+docker image ls -a
+docker rmi hello-world:latest
+docker rmi c567b231f656
+
+docker help volume
+docker volume ls
+
+docker help network
+docker network ls
+
+
+
+docker network prune -f
+
+
+
+docker compose : (it needs to be installed separately sometimes)
+
+docker compose version
+
+docker-compose.yml
+docker compose up
+
+
+
+
+
+
+# MASTER PROMPT – PREMIUM CINEMATIC MOTIVATIONAL VIDEO
+# LOYALTY TO YOURSELF
+
+Create an ultra-realistic, emotionally powerful, premium-quality cinematic motivational video inspired by the following message.
+
+The final result must feel like a high-end Hollywood motivational film compressed into exactly 10 seconds.
+
+**THE MOST IMPORTANT CREATIVE REQUIREMENTS:**
+
+1. Use ONLY the face and facial identity of the person in the uploaded reference image. Completely ignore and do NOT reproduce the clothing in the reference image.
+2. Dress the character in an elegant, premium Italian-style petroleum-blue suit with matching trousers, a crisp white shirt, and a sophisticated mustard-yellow Italian silk tie.
+3. The character must personally speak the entire dialogue on camera with realistic, perfectly synchronized lip movements.
+4. The entire dialogue must finish by second 8.75.
+5. The words LOYALTY and YOURSELF must become the two most powerful audiovisual moments of the film.
+6. Every single word, especially "but to YOURSELF", MUST be spoken completely and audibly. No words may be omitted or shortened.
+
+---
+
+# 1. EXACT VOICE SCRIPT – ABSOLUTELY DO NOT CHANGE
+
+The main character must personally speak these exact words:
+
+"The most important skill in 2027 is not artificial intelligence.
+
+It is LOYALTY — not to others, but to YOURSELF."
+
+**STRICT DIALOGUE RULES:**
+
+- Speak every word exactly as written.
+- Do not add any words.
+- Do not remove any words.
+- Do not paraphrase or shorten any sentence.
+- Do not omit small connecting words.
+- Do not skip the words "but to".
+- Do not replace "but to YOURSELF" with just "YOURSELF".
+- Do not allow the final sentence to be cut off.
+- Pronounce every word clearly and naturally.
+- Preserve the complete original sentence structure.
+
+The words "but to" are particularly important and MUST be clearly audible.
+
+The complete final phrase must be:
+
+"not to others, BUT TO YOURSELF."
+
+Never shorten it to "not to others, YOURSELF."
+
+---
+
+# 2. EXACT VIDEO DURATION AND REVISED TIMING
+
+**TOTAL VIDEO DURATION: EXACTLY 10 SECONDS.**
+
+The entire spoken dialogue must finish by second 8.75.
+
+The final 1.25 seconds (8.75–10.00) must be reserved exclusively for the cinematic ending.
+
+IMPORTANT: Do NOT use the previous 8-second speech deadline. The new and final speech deadline is 8.75 seconds.
+
+## MANDATORY WORD-BY-WORD TIMELINE
+
+**0.00–3.45 seconds**
+
+Spoken dialogue:
+
+"The most important skill in 2027 is not artificial intelligence."
+
+Speak the complete sentence naturally and clearly.
+
+**3.50–3.90 seconds**
+
+Spoken dialogue:
+
+"It is"
+
+**3.90–4.90 seconds**
+
+Spoken dialogue:
+
+"LOYALTY"
+
+Deliver this word with powerful vocal emphasis.
+
+**4.90–5.15 seconds**
+
+A very brief dramatic transition. Do not introduce extra dialogue.
+
+**5.15–6.30 seconds**
+
+Spoken dialogue:
+
+"not to others"
+
+Speak both parts clearly.
+
+**6.30–6.85 seconds**
+
+Spoken dialogue:
+
+"BUT TO"
+
+CRITICAL: Both words MUST be spoken distinctly and audibly.
+
+Do NOT skip, shorten, swallow, or omit this phrase.
+
+Do NOT jump directly from "others" to "YOURSELF".
+
+**6.85–8.65 seconds**
+
+Spoken dialogue:
+
+"YOURSELF."
+
+Deliver this final word with the strongest emotional emphasis of the entire video.
+
+**8.75–10.00 seconds**
+
+Complete silence and final cinematic ending.
+
+No additional dialogue, narration, or mouth movements.
+
+The final word must be completely finished before second 8.75.
+
+These timestamps are mandatory production instructions, not optional suggestions.
+
+If necessary, adjust the vocal pacing slightly while preserving natural English pronunciation, but NEVER sacrifice or omit any word.
+
+---
+
+# 3. CHARACTER REFERENCE – FACE ONLY
+
+Use the uploaded image as the PRIMARY reference for the person's facial identity ONLY.
+
+**VERY IMPORTANT: USE THE FACE, NOT THE CLOTHING.**
+
+The uploaded image is provided exclusively to preserve the identity and appearance of the person's face.
+
+PRESERVE:
+
+- Exact facial identity.
+- Facial structure and proportions.
+- Eyes and eyebrows.
+- Nose.
+- Lips.
+- Jawline.
+- Skin tone.
+- Hairstyle and hairline.
+- Distinctive facial characteristics.
+
+DO NOT COPY OR REPRODUCE:
+
+- The clothing in the uploaded image.
+- The original shirt.
+- The original jacket or suit.
+- The original tie.
+- Any accessories from the reference image.
+- The original outfit colors.
+- The original outfit styling.
+
+Do not allow the clothing from the reference image to influence the newly generated outfit.
+
+Generate a completely new body appearance and wardrobe around the preserved face.
+
+The character must look exactly like the same person in the reference image, but dressed in the new Italian outfit specified below.
+
+Never replace the character with another actor or a random alternative face.
+
+Maintain identical facial identity in every scene and camera angle.
+
+The character must remain photorealistic and natural.
+
+---
+
+# 4. SIGNATURE WARDROBE – LUXURY ITALIAN STYLE
+
+**THIS OUTFIT IS MANDATORY THROUGHOUT THE ENTIRE VIDEO.**
+
+Dress the main character in a sophisticated, luxurious Italian business outfit.
+
+The outfit must look like it was designed and tailored by a premium Italian fashion house.
+
+## THE SUIT
+
+- Elegant deep petroleum-blue suit.
+- Rich, sophisticated petrol-blue color.
+- Premium Italian sartorial tailoring.
+- Beautifully structured shoulders.
+- Slim, refined, perfectly fitted silhouette.
+- Premium wool or luxurious wool-blend fabric.
+- Elegant tailored jacket.
+- Matching petroleum-blue trousers.
+- Sophisticated, understated luxury.
+- Modern Italian executive aesthetic.
+
+The suit must look expensive, stylish, and impeccably tailored.
+
+Avoid ordinary-looking office suits.
+
+## THE SHIRT
+
+- Crisp, elegant white dress shirt.
+- Premium cotton fabric.
+- Perfectly fitted collar.
+- Clean, sophisticated appearance.
+
+## THE TIE
+
+**THE MUSTARD-YELLOW TIE IS AN IMPORTANT SIGNATURE DETAIL.**
+
+- Elegant mustard-yellow Italian silk tie.
+- Rich, warm mustard-yellow color.
+- Premium silk texture.
+- Sophisticated Italian tie styling.
+- Beautiful, perfectly tied knot.
+- Refined contrast against the petroleum-blue suit and white shirt.
+
+The mustard-yellow color must be clearly recognizable.
+
+Do not replace it with bright yellow, orange, gold, or another color.
+
+## OVERALL STYLE
+
+The character must look like a sophisticated, successful Italian gentleman with exceptional personal style.
+
+The outfit must communicate confidence, discipline, refinement, and understated luxury.
+
+Keep the exact same outfit in every scene.
+
+No wardrobe changes.
+
+No random color variations.
+
+No logos, visible brand names, or distracting accessories.
+
+**WARDROBE PRIORITY:**
+
+The petroleum-blue Italian suit and mustard-yellow Italian silk tie must remain visually consistent throughout the entire 10-second video.
+
+---
+
+# 5. ON-CAMERA SPEECH AND PERFECT LIP SYNC
+
+THIS IS A NON-NEGOTIABLE REQUIREMENT.
+
+The character must personally speak every word of the dialogue directly to the camera.
+
+This is NOT a voice-over video.
+
+Do NOT create a separate narrator.
+
+LIP-SYNC REQUIREMENTS:
+
+- Accurately synchronize the character's mouth with the actual spoken audio, frame by frame.
+- Match lips, jaw, tongue, and facial muscles to the pronunciation of every word and syllable.
+- Use natural and realistic English speech articulation.
+- Maintain the original facial identity during speech.
+- Avoid facial distortions.
+- Use natural blinking and realistic expressions.
+- Ensure the mouth visibly articulates the words "but to".
+- Give special attention to the pronunciation of "LOYALTY" and "YOURSELF".
+- Never freeze the character's face while the voice continues.
+- Never generate random mouth movements.
+
+CAMERA REQUIREMENTS:
+
+- Keep the character's face visible during the dialogue.
+- Use frontal or three-quarter camera angles.
+- Use cinematic close-ups and medium close-ups.
+- Do not show the character from behind while speaking.
+- Do not cut away from the character during important dialogue.
+- Maintain strong direct eye contact during the emotional climax.
+
+The audience must clearly see that the actual person in the reference image is speaking.
+
+---
+
+# 6. SCENE 1 – THE WORLD OF DISTRACTIONS (0.00–3.45 SECONDS)
+
+Show the main character walking through a sophisticated futuristic city at night.
+
+He is wearing the mandatory petroleum-blue Italian suit, crisp white shirt, and mustard-yellow silk tie.
+
+Use a cinematic front-facing tracking shot or three-quarter tracking shot that clearly reveals his face and upper-body outfit.
+
+The mustard-yellow tie should be subtly visible and recognizable.
+
+Surround him with sophisticated visual elements representing:
+
+- Artificial intelligence.
+- Social media.
+- Content creation.
+- Stock market charts.
+- Financial markets.
+- Money and technology.
+- External expectations and distractions.
+
+Use cinematic reflections, digital screens, dramatic shadows, sophisticated architecture, and atmospheric lighting.
+
+The futuristic city should look visually impressive but overwhelming.
+
+The character remains confident, composed, and focused.
+
+CAMERA:
+
+Use smooth cinematic tracking and gradually move closer to the character's face.
+
+DIALOGUE – SPOKEN DIRECTLY BY THE CHARACTER:
+
+"The most important skill in 2027 is not artificial intelligence."
+
+Make sure the character visibly speaks this complete sentence.
+
+Synchronize every mouth movement with the actual voice.
+
+Display dynamic English subtitles synchronized word for word.
+
+The scene must build anticipation for the main message.
+
+---
+
+# 7. SCENE 2 – THE TURNING POINT AND LOYALTY (3.50–5.15 SECONDS)
+
+The character gradually stops walking.
+
+He turns away from the digital distractions.
+
+The surrounding city lights begin to fade.
+
+The environment becomes darker, quieter, and more minimalistic.
+
+Transition into a cinematic close-up.
+
+The character looks directly into the camera.
+
+His expression communicates confidence, determination, self-respect, and inner strength.
+
+His petroleum-blue suit and mustard-yellow tie remain consistent.
+
+DIALOGUE:
+
+"It is LOYALTY"
+
+VOCAL PERFORMANCE:
+
+"It is" should sound calm, confident, and deliberate.
+
+On the word LOYALTY, the voice must become substantially stronger.
+
+Use a deep, rich, resonant, masculine voice with controlled authority.
+
+Do not shout.
+
+## VISUAL IMPACT – LOYALTY
+
+At the exact moment the character speaks LOYALTY:
+
+- Display LOYALTY in exceptionally large, bold cinematic typography.
+- Use premium metallic gold or elegant golden-white lettering.
+- Make the word visually dominant.
+- Introduce it with a powerful, smooth cinematic reveal.
+- Use subtle golden illumination.
+- Add a controlled cinematic light flare.
+- Synchronize the animation with the pronunciation.
+- Do not cover the character's eyes, mouth, or face.
+
+The word LOYALTY must feel monumental and unforgettable.
+
+## SOUND DESIGN – LOYALTY
+
+At the exact pronunciation of LOYALTY:
+
+- Add a deep cinematic bass impact.
+- Introduce a subtle atmospheric sound swell.
+- Give the word a strong but refined sonic presence.
+- Keep the character's voice clear and dominant.
+
+---
+
+# 8. SCENE 3 – THE EMOTIONAL CLIMAX (5.15–8.75 SECONDS)
+
+THIS IS THE MOST IMPORTANT SCENE OF THE ENTIRE VIDEO.
+
+The character looks directly into the camera with unwavering eye contact.
+
+Use an intense cinematic close-up.
+
+The futuristic background disappears into darkness.
+
+Use dramatic directional lighting with subtle warm golden highlights illuminating his facial features.
+
+His eyes communicate determination, self-belief, and absolute conviction.
+
+The character's face and mouth must remain clearly visible.
+
+## EXACT DIALOGUE – DO NOT OMIT ANY WORD
+
+The character must personally speak the complete sentence:
+
+"not to others, but to YOURSELF."
+
+**THE WORDS MUST BE SPOKEN IN THIS EXACT ORDER:**
+
+1. "not"
+2. "to"
+3. "others"
+4. "but"
+5. "to"
+6. "YOURSELF"
+
+All six parts must be clearly audible.
+
+The phrase "but to" must have its own dedicated speaking interval from 6.30 to 6.85 seconds.
+
+Do not skip directly from "others" to "YOURSELF".
+
+The character must visibly articulate both words "but" and "to".
+
+The subtitles must also display "BUT TO" at the correct moment.
+
+## VOCAL PERFORMANCE – TWO EMOTIONAL LEVELS
+
+**"not to others"**
+
+- Use a calm, serious, reflective tone.
+- Reduce vocal intensity slightly.
+- Create a meaningful contrast with LOYALTY.
+- Deliver the words naturally and clearly.
+
+**"but to YOURSELF."**
+
+This is the strongest and most emotionally powerful vocal moment of the film.
+
+On "but to", use a clear, deliberate, connected delivery that naturally leads into YOURSELF.
+
+On YOURSELF:
+
+- Deliver the word with maximum emotional conviction.
+- Use a powerful, deep, resonant masculine voice.
+- Increase vocal intensity and authority.
+- Make it personal, emotional, and unforgettable.
+- Finish with absolute confidence.
+- Do not shout.
+- Avoid artificial vocal distortion.
+
+The audience must feel that the character is making a deeply personal declaration.
+
+## VISUAL IMPACT – YOURSELF
+
+At the exact moment the character speaks YOURSELF:
+
+- Create the tightest and most powerful close-up of the character's face.
+- Maintain direct eye contact.
+- Display YOURSELF in exceptionally large and bold cinematic typography.
+- Use premium metallic gold or elegant warm-white lettering.
+- Introduce the word with a powerful, smooth cinematic reveal.
+- Use a subtle golden light burst or atmospheric illumination.
+- Make YOURSELF the most visually dominant word in the entire film.
+- Synchronize the visual reveal precisely with the actual spoken word.
+- Never obstruct the character's mouth.
+
+The audience must simultaneously hear the emotional strength of YOURSELF and see the character's conviction in his eyes.
+
+## SOUND DESIGN – YOURSELF
+
+YOURSELF must receive the strongest cinematic sound treatment.
+
+- Introduce a deep cinematic bass impact.
+- Add an atmospheric musical swell.
+- Create the emotional peak of the entire video.
+- Make the sound premium and sophisticated.
+- Never overpower the character's voice.
+
+The entire video must build toward this moment.
+
+---
+
+# 9. SPECIAL AUDIOVISUAL EMPHASIS – LOYALTY AND YOURSELF
+
+These two words are the central message of the film.
+
+They must create two distinct and unforgettable impressions.
+
+**LOYALTY = POWER AND AUTHORITY**
+
+- Powerful deep vocal delivery.
+- Dramatic cinematic bass impact.
+- Large metallic-gold typography.
+- Determined facial expression.
+- Strong visual reveal.
+
+**YOURSELF = EMOTIONAL CONNECTION AND CONVICTION**
+
+- Strongest vocal emphasis.
+- Unwavering eye contact.
+- Extreme cinematic close-up.
+- Monumental golden-white typography.
+- Strongest cinematic sound impact.
+- Powerful emotional climax.
+
+The visual, vocal, and sound effects must be synchronized exactly with the pronunciation of these two words.
+
+Do not make either word feel ordinary.
+
+---
+
+# 10. SUBTITLES – MANDATORY
+
+Display accurate English subtitles throughout the entire spoken dialogue.
+
+REQUIREMENTS:
+
+- Subtitles must match the exact spoken dialogue word for word.
+- Synchronize every word with the actual audio.
+- Do not display the entire sentence at once.
+- Use dynamic cinematic subtitle animations.
+- Each word or phrase must appear at the exact moment it is spoken.
+- Position subtitles in the lower third.
+- Use elegant, bold, modern typography.
+- Keep subtitles readable and properly spaced.
+- Highlight LOYALTY and YOURSELF with subtle golden accents.
+- Do not show subtitles ahead of the voice.
+- Do not show subtitles behind the voice.
+- Do not omit connecting words.
+- Do not omit "BUT TO".
+- Do not display dialogue subtitles during the final silent scene.
+
+IMPORTANT SUBTITLE TIMING:
+
+- 0.00–3.45: Full first sentence.
+- 3.50–3.90: "It is"
+- 3.90–4.90: "LOYALTY"
+- 5.15–6.30: "not to others"
+- 6.30–6.85: "BUT TO"
+- 6.85–8.65: "YOURSELF"
+
+Make sure the subtitles reflect the actual spoken words, not an abbreviated version.
+
+---
+
+# 11. FINAL SCENE – SILENT CINEMATIC ENDING (8.75–10.00 SECONDS)
+
+The complete dialogue has finished.
+
+The character naturally closes his mouth.
+
+He maintains a powerful, confident facial expression.
+
+Hold a cinematic close-up for approximately half a second.
+
+Then smoothly transition to the final dark screen.
+
+Display:
+
+LOYALTY
+
+TO YOURSELF.
+
+VISUAL DESIGN:
+
+- LOYALTY must be exceptionally large and bold.
+- YOURSELF must be equally prominent.
+- Use luxurious metallic-gold or elegant golden-white typography.
+- Add a subtle cinematic glow.
+- Use a sophisticated dark background.
+- Maintain a minimalist, premium composition.
+- Keep the final message visible until the video ends.
+
+AUDIO:
+
+Complete silence from 8.75 to 10.00 seconds.
+
+No dialogue.
+No narration.
+No music.
+No sound effects.
+No additional vocalization.
+
+The final frame should leave a powerful and lasting impression.
+
+---
+
+# 12. VISUAL STYLE AND CINEMATOGRAPHY
+
+- Ultra-realistic cinematic quality.
+- Photorealistic human character.
+- Premium Hollywood-style color grading.
+- Dark, sophisticated, minimalist aesthetic.
+- Deep black shadows.
+- Elegant warm golden highlights.
+- Smooth cinematic camera movements.
+- Professional close-up cinematography.
+- Natural facial expressions.
+- Realistic human movements.
+- High-end motivational film aesthetic.
+- Sophisticated futuristic city environment.
+- Beautiful cinematic reflections.
+- Professional transitions.
+- Subtle slow-motion effects where appropriate.
+- Premium Italian executive fashion aesthetic.
+
+Maintain the same face, petroleum-blue suit, white shirt, and mustard-yellow tie throughout every scene.
+
+Avoid cartoon-like visuals, artificial faces, exaggerated facial expressions, excessive visual effects, and unnecessary background details.
+
+---
+
+# 13. AUDIO QUALITY
+
+CHARACTER VOICE:
+
+- Deep masculine voice.
+- Rich and resonant tone.
+- Confident and authoritative delivery.
+- Clear English pronunciation.
+- Natural human articulation.
+- Authentic emotional expression.
+- Consistent voice identity.
+- Strong vocal emphasis on LOYALTY.
+- Maximum emotional conviction on YOURSELF.
+- Clearly audible pronunciation of "but to".
+
+BACKGROUND MUSIC:
+
+- Premium cinematic instrumental music.
+- Dark atmospheric textures.
+- Gradual emotional build.
+- Subtle orchestral elements.
+- Deep cinematic bass.
+- Sophisticated sound design.
+- Never overpower the spoken dialogue.
+
+The music should support the emotional progression and reach its peak during YOURSELF.
+
+All music and sound effects must stop before second 8.75.
+
+---
+
+# 14. TECHNICAL REQUIREMENTS
+
+- Total duration: EXACTLY 10 seconds.
+- Aspect ratio: Vertical 9:16.
+- Resolution: 4K if supported.
+- Frame rate: Cinematic 24fps or 30fps.
+- Optimized for Instagram Reels.
+- Optimized for YouTube Shorts.
+- Optimized for TikTok.
+- No watermarks.
+- No logos.
+- No unnecessary text.
+- No extra scenes.
+- No additional dialogue.
+- No external narrator.
+- No narration after second 8.75.
+- Accurate lip synchronization.
+- Accurate subtitle synchronization.
+- Consistent facial identity.
+- Consistent wardrobe.
+- Professional cinematic editing.
+- Smooth transitions.
+- No visual artifacts.
+- Exactly 10 seconds of final output.
+
+# 15. FINAL CREATIVE INTENTION
+
+The video must communicate one powerful idea:
+
+In a world obsessed with artificial intelligence, content creation, money, technology, and external success, the greatest skill is staying loyal to yourself and keeping the promises you make to yourself.
+
+The main character must personally communicate this message with authenticity, confidence, and emotional conviction.
+
+The video must NOT look like a generic motivational video with an external narrator.
+
+It must look and feel like a real, sophisticated Italian gentleman speaking directly to the viewer.
+
+His petroleum-blue Italian suit, crisp white shirt, and mustard-yellow silk tie must reinforce a premium, confident, and memorable visual identity.
+
+The audience should experience three emotional stages:
+
+1. CURIOSITY – The opening statement captures attention.
+2. POWER – LOYALTY creates a powerful audiovisual impact.
+3. EMOTIONAL CONNECTION – YOURSELF leaves a lasting impression.
+
+The two words must become the defining moments of the film.
+
+LOYALTY must capture the viewer's ears.
+
+YOURSELF must capture the viewer's heart and mind.
+
+---
+
+# FINAL NON-NEGOTIABLE PRIORITIES
+
+1. Use ONLY the face and facial identity from the uploaded reference image.
+2. Completely IGNORE the clothing in the uploaded image.
+3. Dress the character in a premium petroleum-blue Italian suit, white shirt, and mustard-yellow Italian silk tie.
+4. Preserve the same face and outfit throughout the entire video.
+5. Make the character personally speak the complete dialogue.
+6. Achieve realistic, accurate lip synchronization.
+7. Speak every word in the exact original script.
+8. NEVER OMIT THE WORDS "BUT TO".
+9. Give "BUT TO" its dedicated speaking time between 6.30 and 6.85 seconds.
+10. Make LOYALTY vocally and visually powerful.
+11. Make YOURSELF the strongest emotional and cinematic moment.
+12. Synchronize dialogue, subtitles, facial expressions, typography, and sound effects.
+13. Finish all spoken dialogue by second 8.75.
+14. Keep the final 1.25 seconds completely silent.
+15. Deliver exactly 10 seconds of finished video.
+
+**FINAL RESULT:**
+
+A premium, ultra-realistic, cinematic motivational film featuring the exact person from the uploaded reference image, wearing an elegant petroleum-blue Italian suit and mustard-yellow silk tie, looking directly into the camera and delivering the complete message with powerful vocal performance and perfect lip synchronization:
+
+"IT IS LOYALTY — NOT TO OTHERS, BUT TO YOURSELF."
+
+EVERY WORD MUST BE SPOKEN.
+
+EVERY WORD MUST BE HEARD.
+
+EVERY WORD MUST BE VISUALLY SYNCHRONIZED.
+
+NO WORDS MAY BE OMITTED.

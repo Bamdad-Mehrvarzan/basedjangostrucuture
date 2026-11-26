@@ -1,0 +1,94 @@
+Rest - Restful ?
+Clinet Server via HTTP
+Cachable
+StateLess(darkhast ha az hamdgar khabar nadarand) -> Stateful kojas va chejurie ? (yani dar websocket az hamdgar khabar darand?)
+SOAP ?
+
+Postman - Coolectionesh be dard AI mikhore baraye code nevisi front end? - Ersasl file va binary va dgar mavared chie?
+upload file ba get nemishe , url dar get mahdoodiat dare(chand character?) , rahkar : method haye dgar mesle post ya oon methode jadid HTTP
+memory leak , race condition
+method dispatch , setup
+serializer nested
+EXIST - VALUES- FUNC , Wrapper in DJANGO ORM, SELECT IN SELECT chi bud dar doreye SQL amin mongard?
+Oauth , Oauth2 chist? OpenID Connect
+Amniat beyne microservice ha
+
+
+didane video haye : json chist , http , json in Python
+jit, GIL, Thread , Process, Async , generator , OOP , __slot__, OOP principles
+migration , F() Q()
+pass vs ... in Python
+
+Response
+Request
+View -> CBV
+Serializer va FIeld hash -Model Serializer
+
+GLobal Settings vs Per View
+
+
+allowed methods -> options, head?
+Content-type header (baraye karbar va chizi ke ma mifrestim)
+vary header (kolan har headeri ke dar postman mibinam baresi konim bebinim bayad bashe ya na ba settinge proudction)
+
+Status (az adade kham estefade nashe)-> 422 ->vaghti ke data ghabel pardazesh hast vali masalan yek field nayamade ya email nist , 400 -> masalan JSON eshtebah ferestade
+DRF validate mikonam ke body yek json motabar hast
+
+Authetnticaion:
+Auth needs to be pluggable.
+Authentication always runs at the very start of the view, before the permission and throttling checks occur, and before any other code is allowed to proceed.
+HTTP 401 responses must always include a WWW-Authenticate header, that instructs the client how to authenticate. HTTP 403 responses do not include the WWW-Authenticate header.
+Header ha bayad be dorosti montaghel shavad , mesle Authorization va... (hala nginx hast ya CloudFront hast ya harchi, dar CloudFront , cache policy momkene mohem bashe)
+CSRF kojaye dastane? tafavov ba HTTP REFERRE va CORS , web and mobile - amniatesh chejuri mishe ?
+Mobile , ham http only cookie darad?
+
+Permission
+
+Swagger / Schema -> nahveye estefade baghie az API mast , redoc?
+
+
+Authentication : JWT
+Zakhire sazi JWT baraye amniate balatar dar database or Redis Persistent , pointi dare?
+Az dastres kharej shodane TOKEN Ha , agar password taghir kard
+mostanadad har chizi ke dar requirements.txt hast be Claude bedam
+Header - Payload - Signature - che etellati bayad az karbar zakhire shavad mamoolan dar payload?
+
+
+APIView
+Response
+Request
+Postman
+Endpoint
+Serializer -> dar soorate estefade az in , agar ba model ha ertebart dasht , bar asase an field model neveshte shavad
+Model Serializer
+Serializer Field (general attributes, specicif attributes) (custom validation) (field level , object level) (validators) (az serializer be database vasl nashim !)
+Validation query_params?
+
+Renderer
+Parser
+Status (Explicit benevisim)
+Authentication Method (shenasayi karbar ba token) (JWT)
+Permission (has_permission, has_object_permission -> zamane ejrashoon engar tafavot dare)(custom permission)
+Baresi method haye APIView
+
+
+https://www.toptal.com/developers/gitignore/
+
+
+
+AWS Sign Up
+SECRET KEY, Access key, endpoint URL
+SAKHTE BUCKET
+# backup database va file ha ( ke mesle dataceneter dubai bega nare)
+# bucket ke sakhtam bayad marboot be ye proje khas va hamchenin VPC bashad !
+
+
+
+# tarikhe updated_at bayad va created_at bayad ba HISTORIC hamahang bashad
+
+
+
+
+Baraye FrontEND NEXT JS :
+1- Login System Django negah shavad va baraye Register ina ham emal shavad
+2- Language Switcher

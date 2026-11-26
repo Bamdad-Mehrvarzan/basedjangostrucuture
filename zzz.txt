@@ -1,0 +1,95 @@
+Python version 3.14.7
+
+dadane setting be entyrypoint baraye gunicorn va dev va test va..
+
+DJANGO_SETTINGS_MODULE
+
+    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'config.settings')
+
+
+pip install core -> estefade nashavad
+pip install apps ham hamintor
+
+agar project DRF bood, niaz be status_codes.py nist ( status_code alan az 3.18.0 copy shode)
+
+
+# ruff - pycodestyle va oonyeki baraye ci cd
+# ci cd - > migrations -> collectstatic
+
+# Hamishe linux dar nazar gerefte shavad
+
+# Single Responsinlity
+
+
+#AnonymusRequiredMixin in dar accunts bashad
+
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Shop.settings')
+masire admin bayad rate limit , ip , va two factor authentication dashte bashad
+
+# config :
+1-wsgi.py (OK, settings should not be added to this file because of .env file)
+2-asgy.py (OK, settings should not be added to this file because of .env file)
+3-__init__.py (OK)
+
+
+# zamani ke version Django gharar shod avaz she (minor ya major, relase patch)
+- ham document check beshe baraye taghirat
+- ham yekbar nasb beshe bebinim file hayi ke pish farz tolid shode taghri dashte ya na
+- ham chenin yek app ham install she, bebinim dar apps.py an che neveshte shode !
+
+
+
+# Deployment :
+- https://docs.djangoproject.com/en/6.1/howto/deployment/wsgi/
+- https://docs.djangoproject.com/en/6.1/howto/deployment/asgi/
+- https://docs.djangoproject.com/en/6.1/topics/http/urls/
+- python manage.py check --production or -- deployment?
+- directory haye test bayad dar production bashand ya na ?
+- settigs haye har mohit va mavarede jodaganeye har mohit , chejuri dar dockergnore modiriat shavand
+
+
+
+
+## strip() for form django admin , first_name , lastname va harchizi ke lazeme
+
+## def email_user(self, subject, message, from_email=None, **kwargs):
+## from django.core.mail import send_mail
+
+# sakhtane migration chejur bayad bashe dar local !
+# chegoone port dakhlie container masalan baraye postgre yek chiz dge bashe ?
+## docker compose exec web python manage.py makemigrations
+
+
+
+
+# Translation : 
+ - verbose_name = _('User Management')
+ dar zaban haye mokhtalef momkene jam ya moftad tarjobe beshe var dar englisi mofrad neveshte mishe
+ in mozoor dar morede app haye dg ham sedgh mikone
+
+# Tests :
+ - fekr beshe chejuri dar dockerginore nabashe , va aslan kojaye ci/cd gharar migire?
+
+
+Nokte : code bayad backward compatible beshe baraye mirgration , chon dgar servera hanooz dar hal kar hastand ya dgar container ha ya podha
+
+
+
+Nokte : tarjome haye har kodam dar khodash bashad , va DJango ro force konim ke az haman locales marboote estefade konad
+# ham chenin ordering installed app moheme baraye tarjome
+# ham chenin dar entehaye project piade sazi beshe
+# locale baraye directory core ham moheme
+
+
+
+
+
+
+# Projecte hypercharkh baresi beshe chiz haye khuubi dare (taghvim shamsi , request log, admin reques tlog)
+
+
+
+
+# Directory tests dar image nabashad (bad az yadgiri CI/CD)
+
+baraye dastoorate docker , bayad python benvisim ya python3?

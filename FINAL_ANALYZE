@@ -1,0 +1,26 @@
+Check for each Project : the word "Shop"
+Check for each Project : -> version jadid install shavad va taghirat baresi shavad
+
+** dar payan yek pycodestyle . baraye kole proje zade shavad
+
+https://docs.djangoproject.com/en/6.1/howto/deployment/wsgi/  (version 6.1 dar in link badan bayad update shavad, aval version jadid ra rooye pc nasb konam , link ra bebinam va sepas copy konam)
+
+https://docs.djangoproject.com/en/6.1/howto/deployment/asgi/  (version 6.1 dar in link badan bayad update shavad, aval version jadid ra rooye pc nasb konam , link ra bebinam va sepas copy konam)
+
+https://docs.djangoproject.com/en/6.1/topics/http/urls/  (version 6.1 dar in link badan bayad update shavad, aval version jadid ra rooye pc nasb konam , link ra bebinam va sepas copy konam)
+
+Django Admin Dar Production (tebghe dastane Gemini bashad dar AWS)
+
+
+
+
+# collation dar sathe database, jadval, column (cs bashad?) baraye email hatman baresi she
+# motor database,
+# unicode
+
+# EXPLAIN ANALYZE
+# explain()
+# EXPLAIN Executor
+# Index bar asase Query bayad neveshte shava (include, expression, oppclass, condition)
+
+# email_user send_mail
